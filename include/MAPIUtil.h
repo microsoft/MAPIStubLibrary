@@ -274,7 +274,7 @@ DECLARE_MAPI_INTERFACE_PTR(IPropData, LPPROPDATA);
 
 /*	CreateIProp()
  *		Creates the internal memory structures and object handle
- *		to bring a new property interface into existance.
+ *		to bring a new property interface into existence.
  *
  *	lpInterface
  *		Interface ID of the TableData object (IID_IMAPIPropData)

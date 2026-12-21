@@ -1781,7 +1781,7 @@ DECLARE_MAPI_INTERFACE_PTR(IExchangeNntpNewsfeed, LPEXCHANGENNTPNEWSFEED);
 #define MDB_LIMIT_NO_CHECK				0x8
 #define MDB_LIMIT_DISABLED				0x10
 
-/* A define for "no quota infomation" when retrieving the quota information */
+/* A define for "no quota information" when retrieving the quota information */
 #define MDB_QUOTA_NOQUOTA				0xFFFFFFFF
 
 /*------------------------------------------------------------------------
